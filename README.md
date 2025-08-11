@@ -8,7 +8,7 @@
 1. Abra o seu terminal MINGW64 na pasta escolhida.
 2. clone o repositório:
 
-git clone http://linkcompletoaqui
+git clone https://github.com/Marcelo-Uk/7th-ia-crypto.git
 
 3. Crie o ambiente virtual
 
