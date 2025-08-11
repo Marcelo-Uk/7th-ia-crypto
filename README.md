@@ -8,31 +8,33 @@
 1. Abra o seu terminal MINGW64 na pasta escolhida.
 2. clone o repositório:
 
-git clone https://github.com/Marcelo-Uk/7th-ia-crypto.git
+`git clone https://github.com/Marcelo-Uk/7th-ia-crypto.git`
 
 3. Crie o ambiente virtual
 
-python -m venv venv (aguarde, pois leva alguns segundos)
+`python -m venv venv`
+(aguarde, pois leva alguns segundos)
 
 4. Ative o ambiente virtual
 
-source venv/scripts/activate (esse é o comando usando o MINGW64, em outros bashes pode ser diferente)
+`source venv/scripts/activate`
+(esse é o comando usando o MINGW64, em outros bashes pode ser diferente)
 
 5. Instale as dependências necessárias
 
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 6. depois de instalar, abra o vscode para ver os scripts:
 
-code .
+`code .`
 
 7. Execute o jupyter lab para rodar o script no browser
 
-jupyter lab'
+`jupyter lab`
 
 8. Para rodar o projeto todo no jupyter, clique na primeira célula, depois acesse o menu:
 
-"Kernel" > "Restart Kernel and Run All Cells..."
+`"Kernel" > "Restart Kernel and Run All Cells..."`
 
 
 # O que o projeto faz:
